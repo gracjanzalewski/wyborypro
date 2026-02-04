@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/components/PollCard.tsx","./src/lib/api.ts","./src/pages/AdminPanel.tsx","./src/pages/Dashboard.tsx","./src/pages/DatabaseExplorer.tsx","./src/pages/GraphicsGenerator.tsx","./src/pages/PollEntry.tsx","./src/types/index.ts"],"version":"5.9.3"}
